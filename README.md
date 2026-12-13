@@ -1,5 +1,7 @@
 # DeterministicChaos: Reproducible Async Concurrency Fuzzer
 
+[![CI](https://github.com/subratsahu3/deterministic-chaos/actions/workflows/ci.yml/badge.svg)](https://github.com/subratsahu3/deterministic-chaos/actions/workflows/ci.yml)
+
 **Live Interactive Web App:** [https://subratsahu3.github.io/deterministic-chaos/](https://subratsahu3.github.io/deterministic-chaos/)
 
 
